@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="An interactive voxel pagoda garden built with Three.js."
+    />
+    <title>Voxel Pagoda Garden</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="Interactive voxel pagoda garden"></canvas>
+      <header class="hud">
+        <div class="title-block">
+          <h1>Voxel Pagoda Garden</h1>
+          <p>Orbit the lantern-lit pond, bridge, cherry trees, and tiered pagoda.</p>
+        </div>
+        <nav class="controls" aria-label="Scene controls">
+          <button
+            class="control-button is-active"
+            type="button"
+            data-mood="twilight"
+            aria-pressed="true"
+          >
+            Twilight
+          </button>
+          <button class="control-button" type="button" data-mood="dawn" aria-pressed="false">
+            Dawn
+          </button>
+          <button class="control-button" type="button" data-mood="night" aria-pressed="false">
+            Night
+          </button>
+        </nav>
+      </header>
+      <aside class="legend" aria-label="Garden details">
+        <span>Drag to orbit</span>
+        <span>Scroll to zoom</span>
+        <span>Lanterns and koi animate</span>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
